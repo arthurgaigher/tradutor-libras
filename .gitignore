@@ -1,0 +1,7 @@
+# Dados pessoais gerados pelo programa (amostras, histórico, modelo treinado, log)
+libras_tradutor/data/
+
+# Ambiente Python
+.venv/
+__pycache__/
+*.pyc
