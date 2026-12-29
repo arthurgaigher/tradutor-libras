@@ -1,0 +1,215 @@
+﻿==================================================================
+              TRADUTOR DE LIBRAS - COMO USAR
+         Guia passo a passo (não precisa saber programar)
+==================================================================
+
+O que este programa faz:
+  Você faz as letras do alfabeto de LIBRAS com a mão em frente à
+  webcam. O programa reconhece cada letra, escreve as palavras na
+  tela e pode ler o texto em voz alta.
+
+Importante: na primeira vez, VOCÊ ensina as letras ao programa
+(Parte 3). Ele só reconhece as letras que forem ensinadas.
+
+Você vai precisar de:
+  - Um computador com Windows 10 ou 11
+  - Uma webcam (a do notebook serve)
+  - Internet (só para a instalação)
+
+
+------------------------------------------------------------------
+ PARTE 1 - INSTALAR O PYTHON (só uma vez, cerca de 5 minutos)
+------------------------------------------------------------------
+O programa precisa do "Python" instalado no computador.
+
+  1. Abra o navegador e entre neste endereço:
+        https://www.python.org/downloads/release/python-31210/
+
+  2. Desça a página até "Files" e clique em:
+        Windows installer (64-bit)
+     O arquivo será baixado.
+
+  3. Abra o arquivo baixado (python-3.12.10-amd64.exe).
+
+  4. MUITO IMPORTANTE: na primeira tela, marque a caixinha
+        [x] Add python.exe to PATH
+     (fica na parte de baixo da janela)
+
+  5. Clique em "Install Now" e espere terminar.
+     Se o Windows perguntar se permite alterações, clique em "Sim".
+
+  6. Quando aparecer "Setup was successful", clique em "Close".
+
+  Observação: use a versão 3.12. Versões mais novas do Python podem
+  não funcionar com este programa.
+
+
+------------------------------------------------------------------
+ PARTE 2 - INSTALAR O PROGRAMA (só uma vez, de 5 a 20 minutos)
+------------------------------------------------------------------
+  1. Abra a pasta "tradutor-libras" (onde está este arquivo).
+
+  2. Dê dois cliques em:   1 - Instalar.bat
+
+     Se aparecer uma tela azul "O Windows protegeu o computador":
+        clique em "Mais informações" e depois em "Executar assim mesmo".
+
+  3. Uma janela preta vai abrir e mostrar várias mensagens.
+     Espere e NÃO feche a janela.
+
+  4. Quando aparecer "INSTALACAO CONCLUIDA COM SUCESSO!",
+     aperte qualquer tecla para fechar.
+
+  Pronto! Não é preciso instalar de novo.
+
+  Dica: para abrir mais fácil, clique com o botão direito em
+  "2 - Abrir Tradutor.bat" > "Mostrar mais opções" > "Enviar para" >
+  "Área de trabalho (criar atalho)". Assim aparece um atalho na
+  Área de Trabalho.
+
+
+------------------------------------------------------------------
+ PARTE 3 - ENSINAR AS LETRAS (primeira vez)
+------------------------------------------------------------------
+  1. Dê dois cliques em:   2 - Abrir Tradutor.bat
+     Espere alguns segundos até a janela do programa abrir.
+
+  2. Clique no botão roxo "Configurar e Treinar Sinais"
+     (canto superior direito). A câmera liga sozinha.
+     Se o Windows pedir permissão para usar a câmera, permita.
+
+  3. Na aba "Capturar sinais":
+       a) Em "Letra / sinal", escolha a letra. Comece pela "A".
+       b) Clique em "Iniciar captura".
+       c) Aparece uma contagem: 3... 2... 1...
+          Faça o sinal da letra com a mão em frente à câmera.
+       d) Mantenha o sinal enquanto a barra enche (alguns segundos).
+          Durante esse tempo, mexa a mão BEM DE LEVE: um pouco mais
+          perto, um pouco mais longe, um pouco para os lados.
+          Isso ajuda o programa a reconhecer melhor depois.
+       e) Quando aparecer "amostras salvas!", essa captura terminou.
+
+  4. Repita o passo 3 para cada letra (B, C, D...).
+     Você não precisa ensinar todas de uma vez: ensine as que for usar.
+
+  5. Para o programa reconhecer bem, faça 2 ou 3 capturas de cada
+     letra (é só capturar a mesma letra de novo).
+
+  Letras com movimento (H, J, K, X, Z, Ç): faça o movimento da letra
+  repetidamente durante toda a captura.
+
+  Mão direita ou esquerda: o programa reconhece as duas. Se você usa
+  as duas mãos, faça uma captura com cada mão.
+
+  6. Veja como ficou na aba "Sinais cadastrados":
+       - Coluna "Precisão": quanto o programa acerta aquela letra.
+         Verde = ótimo. Amarelo ou vermelho = faça mais capturas dessa
+         letra.
+       - Coluna "Confunde com": a letra com que ela está se misturando.
+       - Para apagar uma letra mal ensinada: selecione a letra na
+         tabela e clique em "Excluir sinal". Depois capture de novo.
+
+  7. Feche a janela de treinamento (X no canto) para voltar.
+
+
+------------------------------------------------------------------
+ PARTE 4 - USAR NO DIA A DIA
+------------------------------------------------------------------
+  1. Abra o programa ("2 - Abrir Tradutor.bat").
+
+  2. Clique em "Iniciar câmera" (botão verde embaixo do vídeo).
+
+  3. Faça uma letra em frente à câmera e segure por cerca de 1 segundo.
+       - O painel da direita mostra a letra que está vendo.
+       - A barra "Estabilidade" enche. Quando ela completa, a letra é
+         escrita no campo "Texto formado" (a letra pisca em verde).
+
+  4. Faça a próxima letra. Para repetir a MESMA letra (ex.: "SS" em
+     "ASSIM"), tire a mão da frente da câmera e faça de novo.
+
+  5. Botões embaixo do texto:
+       Espaço              - separa as palavras
+       Apagar letra        - apaga a última letra
+       Limpar texto        - apaga tudo (o texto vai para o Histórico)
+       Salvar no histórico - guarda a frase no Histórico
+       Reproduzir Áudio    - o computador lê o texto em voz alta
+       Parar áudio         - para a leitura
+
+  6. Você também pode clicar no campo de texto e corrigir digitando.
+
+  7. O "Histórico" (à direita) guarda as frases e palavras anteriores.
+     Dê dois cliques em uma delas para colocá-la de volta no texto.
+
+  Atalhos do teclado:
+       F2  = Espaço
+       F3  = Apagar letra
+       F5  = Reproduzir Áudio
+       Esc = Parar áudio
+
+
+------------------------------------------------------------------
+ DICAS PARA FUNCIONAR MELHOR
+------------------------------------------------------------------
+  - Fique em um lugar bem iluminado (luz de frente, não atrás de você).
+  - Deixe a mão inteira aparecendo no vídeo.
+  - Um fundo liso (parede) ajuda.
+  - Se o programa errar muito uma letra, ensine de novo essa letra e
+    também a letra com que ela se confunde.
+  - Se aparecer "?" no lugar da letra, o programa não reconheceu o
+    gesto: ele é diferente do que foi ensinado. Faça mais capturas.
+
+
+------------------------------------------------------------------
+ PROBLEMAS COMUNS
+------------------------------------------------------------------
+  "Não foi possível abrir a câmera"
+     - Feche outros programas que usam a câmera (Teams, Zoom,
+       WhatsApp, navegador) e tente de novo.
+     - Windows: Configurações > Privacidade e segurança > Câmera >
+       ligue "Permitir que aplicativos da área de trabalho acessem
+       a câmera".
+     - Se tiver mais de uma câmera: Configurar e Treinar Sinais >
+       aba "Ajustes" > "Índice da câmera" > troque para 1 > Salvar.
+
+  Nenhuma letra aparece
+     - Você já ensinou as letras? (Parte 3). É preciso ensinar pelo
+       menos 2 letras diferentes.
+
+  As letras demoram para aparecer
+     - Aba "Ajustes" > diminua "Quadros de estabilidade" (ex.: 8) >
+       Salvar ajustes.
+
+  Aparecem letras repetidas ou erradas sozinhas
+     - Aba "Ajustes" > aumente "Quadros de estabilidade" (ex.: 16) e
+       "Confiança mínima" (ex.: 0,80) > Salvar ajustes.
+
+  A voz sai em inglês ou não sai
+     - Verifique o volume do computador.
+     - Windows: Configurações > Hora e idioma > Fala > Adicionar vozes
+       > Português (Brasil). Depois: aba "Ajustes" > Voz > escolha a
+       voz em português > Salvar ajustes.
+
+  O instalador mostrou "[PROBLEMA]"
+     - Leia a mensagem na janela: ela explica o que fazer.
+     - Geralmente é falta de internet ou Python errado (Parte 1).
+
+  Clico em "2 - Abrir Tradutor.bat" e nada acontece
+     - Espere uns 10 segundos (a primeira abertura é mais lenta).
+     - Rode "1 - Instalar.bat" de novo.
+     - Se continuar, veja o arquivo de erros em:
+          libras_tradutor\data\libras.log
+
+  Mudei a pasta de lugar e parou de funcionar
+     - É normal. Rode "1 - Instalar.bat" de novo.
+
+
+------------------------------------------------------------------
+ ONDE FICAM SEUS DADOS
+------------------------------------------------------------------
+  Tudo o que você ensinou e o histórico ficam na pasta:
+       libras_tradutor\data
+  NÃO apague essa pasta, ou terá que ensinar as letras de novo.
+  Para fazer cópia de segurança (backup) ou levar para outro
+  computador, copie essa pasta "data".
+
+  O programa funciona sem internet depois de instalado.
